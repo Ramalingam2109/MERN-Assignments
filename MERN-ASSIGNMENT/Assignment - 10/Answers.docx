@@ -1,0 +1,17 @@
+1.	What is Java Script? 
+
+-	JavaScript is a high-level programming language primarily used for creating dynamic and interactive web-content. It enables client-side scripting to manipulate web elements.
+-	Handle User interactions, and communicate with servers asynchronously.
+
+2.	Variables and types in JS 
+
+-	Declare a variable named `userAge` and assign it a numerical value representing someone's age.
+-	Declare another variable named `userName` and assign it a string value representing a person's name.
+-	Output both variables using `console.log () `.
+
+
+let userAge = 25;
+let userName = "John Doe";
+
+console.log(userAge);  // Output: 25
+console.log(userName); // Output: John Doe

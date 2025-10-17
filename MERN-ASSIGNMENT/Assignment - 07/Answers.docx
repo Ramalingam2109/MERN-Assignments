@@ -1,0 +1,143 @@
+HTML
+WHAT IS HTML?
+-	HTML (Hyper Text Markup Language) is the standard markup language for creating web pages and web applications.
+WHY HTML IS USED? 
+-	HTML is used to structure content on the web and create the basic skeleton of web pages.
+WHAT IS EMMET?
+-	Emmet is a toolkit for web developers that allows for fast coding using abbreviations that expand into full HTML/CSS code.
+WHAT IS SHORT CUT CREATE of Emmet Boiler plate of HTML?
+-	! or html:5
+WHAT STRUCTURE OF HTML
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <! -- Content goes here -->
+</body>
+</html>
+WHAT IS HEAD TAG
+-	The HEAD tag contains meta-information about the document that isn't displayed on the web page.
+Tags inside HEAD:
+<title>: Defines the title of the document
+<meta>: Provides metadata about the HTML document
+<link>: Links external resources like CSS files
+<style>: Contains CSS styles
+<script>: Contains or links JavaScript code
+Example:
+html
+<head>
+    <title>My Website</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Free Web tutorials">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+    <meta name="author" content="John Doe">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+WHAT IS BODY TAG
+-	The BODY tag contains all the visible content of a web page that users see in their browser.
+Tags inside BODY:
+<h1> to <h6>: Heading tags
+<p>: Paragraph tag
+<div>: Division/section tag
+<span>: Inline container
+<a>: Anchor tag for links
+<img>: Image tag
+<ul>, <ol>, <li>: List tags
+<table>, <tr>, <td>: Table tags
+<form>, <input>, <button>: Form elements
+IMPORTANT 3 ELEMENTS OR TAGS
+HEADING:
+html
+<h1>This is Heading 1</h1>
+<h2>This is Heading 2</h2>
+<h3>This is Heading 3</h3>
+<h4>This is Heading 4</h4>
+<h5>This is Heading 5</h5>
+<h6>This is Heading 6</h6>
+PARAGRAPH:
+html
+<p>This is a paragraph of text that contains information about the topic being discussed on the web page. </p>
+BUTTON:
+html
+<button type="button">Click Me! </button>
+WHAT IS DIFFERENT B/W ELEMENTS & TAGS IN HTML
+-	TAG: Tags are the building blocks of HTML, represented by angle brackets
+Example: <p> is an opening tag, </p> is a closing tag
+-	ELEMENTS: Elements consist of opening tag, content, and closing tag
+Example: <p>This is a paragraph</p> is a complete paragraph element
+CSS
+WHAT IS CSS
+-	CSS (Cascading Style Sheets) is a stylesheet language used to describe the presentation and styling of HTML documents.
+WHY IS CSS
+-	CSS is used to control the layout, colors, fonts, and overall visual appearance of web pages, separating content from presentation.
+HOW TO CONNECT HTML & CSS
+-	Tag used: <link> tag in the head section
+-	Emmet Short cut: link:css
+Example:
+Html
+-	<link rel="stylesheet" href="styles.css">
+HOW TO GET FONT & COLOR, IMAGE, CDN
+💡 Fonts - WEBSITE LINK
+-	Google Fonts: HTTPS://FONTS.GOOGLE.COM
+-	Font Awesome: HTTPS://FONTAWESOME.COM
+-	Adobe Fonts: HTTPS://FONTS.ADOBE.COM
+💡 Color - WEBSITE LINK
+-	Coolors: HTTPS://COOLORS.CO
+-	Color Hunt: HTTPS://COLORHUNT.CO
+-	Adobe Color: HTTPS://COLOR.ADOBE.COM
+💡 IMAGE - WEBSITE LINK
+-	Unsplash: HTTPS://UNSPLASH.COM
+-	Pexels: HTTPS://PEXELS.COM
+-	Pixabay: HTTPS://PIXABAY.COM
+💡 CDN - WEBSITE LINK
+-	CDNJS: HTTPS://CDNJS.COM
+-	jsDelivr: HTTPS://WWW.JSDELIVR.COM
+-	Google Hosted Libraries: HTTPS://DEVELOPERS.GOOGLE.COM/SPEED/LIBRARIES
+BASIC CSS FAMILY
+1. Text family:
+•	font-family: Specifies the font for text
+•	font-size: Sets the size of the font
+•	font-weight: Sets the thickness of the font (normal, bold, 100-900)
+•	font-style: Sets the style of the font (normal, italic, oblique)
+•	text-align: Aligns text (left, right, center, justify)
+•	text-decoration: Adds decoration to text (underline, overline, line-through)
+•	line-height: Sets the space between lines of text
+•	letter-spacing: Sets the space between characters
+2. Color & Background family:
+•	color: Sets the color of text
+•	background-color: Sets the background color of an element
+•	background-image: Sets one or more background images
+•	background-repeat: Sets how background images repeat
+•	background-position: Sets the position of background images
+•	background-size: Sets the size of background images
+•	opacity: Sets the transparency of an element
+3. Box model:
+•	width and height: Sets the width and height of elements
+•	margin: Sets the space outside the element's border
+•	padding: Sets the space inside the element, around the content
+•	border: Sets the border around the element
+•	box-sizing: Defines how the width and height are calculated
+WHEN TO USE BACKGROUND IMG VS IMG TAG
+•	Use <img> tag when the image is part of the content and has semantic meaning
+•	Use background-image when the image is purely for decoration or styling purposes
+LAYOUT
+Layout refers to the arrangement of visual elements on a web page and how they are positioned relative to each other.
+1. FLEX
+-	Flexbox is a one-dimensional layout method for arranging items in rows or columns with flexible sizing and alignment.
+Key Flex Properties:
+-	justify-content: Aligns items along the main axis (flex-start, center, flex-end, space-between, space-around)
+-	align-items: Aligns items along the cross axis (stretch, flex-start, center, flex-end, baseline)
+-	flex: Shorthand for flex-grow, flex-shrink, and flex-basis
+-	flex-wrap: Controls whether items wrap to multiple lines (nowrap, wrap, wrap-reverse)
+-	order: Controls the order of flex items
+2. GRID
+-	CSS Grid is a two-dimensional layout system that can handle both rows and columns simultaneously, providing more complex layouts than Flexbox.
+WHAT IS TAILWIND
+-	Tailwind CSS is a utility-first CSS framework that provides low-level utility classes to build custom designs directly in your markup.
+

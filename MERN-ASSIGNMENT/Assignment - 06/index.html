@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Chat app</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="flex bg-[#241C13] flex-col justify-center items-center min-h-screen text-center text-white px-6 bg-contain bg-center bg-no-repeat relative"
+    style="
+      background-image: url('https://ik.imagekit.io/uqbequiw9/MERN%20Stack%20/Static%20Sites/chatbg.png?updatedAt=1743658563891');
+    "
+  >
+    <!-- Header -->
+    <header
+      class=" bg-[#1c2125] py-4 shadow-lg flex items-center px-48 rounded-b-xl fixed top-0 z-10"
+    >
+      <h1 class="text-xl font-semibold text-white">Rahul</h1>
+    </header>
+
+    <!-- Message Area (Scrollable Content) -->
+    <!-- pt-16 to give space above for the fixed header, pb-4 for footer (if present) -->
+    <main
+      class="message-container flex-grow pt-16 pb-4 overflow-y-auto mt-4 px-4 space-y-3 "
+    >
+      <!-- Message 1: Contact (Left, Gray) -->
+      <div class="flex justify-start">
+        <div
+          class="max-w-[75%] bg-[#333d47] text-white p-3 rounded-tr-xl rounded-b-xl shadow-md"
+        >
+          Hello Rahul, how are you?
+        </div>
+      </div>
+
+      <!-- Message 2: User (Right, Blue) -->
+      <div class="flex justify-end">
+        <div
+          class="max-w-[75%] bg-blue-600 text-white p-3 rounded-tl-xl rounded-b-xl shadow-lg"
+        >
+          Hi Varakumar, I am good. How about you?
+        </div>
+      </div>
+
+      <!-- Message 3: Contact (Left, Gray) -->
+      <div class="flex justify-start">
+        <div
+          class="max-w-[75%] bg-[#333d47] text-white p-3 rounded-tr-xl rounded-b-xl shadow-md"
+        >
+          I'm fine. I published my website recently
+        </div>
+      </div>
+
+      <!-- Message 4: User (Right, Blue) -->
+      <div class="flex justify-end">
+        <div
+          class="max-w-[75%] bg-blue-600 text-white p-3 rounded-tl-xl rounded-b-xl shadow-lg"
+        >
+          Oh great Varakumar! Can you send me the URL?
+        </div>
+      </div>
+
+      <!-- Message 5: User (Right, Blue) - URL Message -->
+      <div class="flex justify-end">
+        <div
+          class="max-w-[75%] bg-blue-600 text-white p-3 rounded-tl-xl rounded-b-xl shadow-lg break-words"
+        >
+          https://varakumar.ccbp.tech
+        </div>
+      </div>
+
+      <!-- Message 6: Contact (Left, Gray) -->
+      <div class="flex justify-start">
+        <div
+          class="max-w-[75%] bg-[#333d47] text-white p-3 rounded-tr-xl rounded-b-xl shadow-md"
+        >
+          Awesome Varakumar, where did you learn?
+        </div>
+      </div>
+
+      <!-- Message 7: User (Right, Blue) -->
+      <div class="flex justify-end">
+        <div
+          class="max-w-[75%] bg-blue-600 text-white p-3 rounded-tl-xl rounded-b-xl shadow-lg"
+        >
+          NxtWave CCBP 4.0 Program
+        </div>
+      </div>
+
+      <!-- Adding extra space for scrolling effect -->
+      <div class="h-4"></div>
+    </main>
+  </body>
+</html>
